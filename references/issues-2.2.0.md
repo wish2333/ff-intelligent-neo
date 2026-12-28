@@ -1412,7 +1412,7 @@ core/auto_editor_api.py
 ### 其他修复
 
 - macos端测试自动剪辑添加至队列时报错：autoCut.Invalid input file name for path
-    generation:/Users/huangmiaosen/Movies/E'儿了 上帝视角[星导晶 NIJISANJI] .mp4，但是这个文件在队列页是可以导入的
+    generation:/Users/<user>/Movies/E'儿了 上帝视角[星导晶 NIJISANJI] .mp4，但是这个文件在队列页是可以导入的
   - 修复完成。原来的检查 normalized_input.startswith("/") || "//" in normalized_input 在 macOS/Linux
       上会把所有绝对路径拦截掉。.. 检查足以防止路径遍历攻击，startswith("/") 和 // 的检查对 Unix 系统的绝对路径是误判。
 

@@ -254,7 +254,7 @@ app.spec
   #4038  3:57 AM  🔵  Build system architecture fully documented by exploration agent  
 General
   #4039           🔵  No macOS app bundle assets exist in project  
-C:\Users\10411\.claude\plans\glowing-swimming-ocean.md
+C:\Users\<user>\.claude\plans\glowing-swimming-ocean.md
   #4040  3:58 AM  ⚖️  Implementation plan created for macOS .app bundle packaging  
   #4041           ⚖️  Plan approved and exiting plan mode for implementation  
 app.spec

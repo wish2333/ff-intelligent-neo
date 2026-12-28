@@ -1,3 +1,5 @@
+> **旧版存档**：本仓库是 Python + Vue 的上一代实现，已停止功能维护。新版本见 [`ff-intelligent-mygo`](https://github.com/wish2333/ff-intelligent-mygo)（Go + MyGo 原生桌面 UI 与无头 CLI）。
+
 # FF Intelligent Neo
 
 FFmpeg batch processing desktop tool built with Python + Vue.js.

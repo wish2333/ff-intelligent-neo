@@ -32,7 +32,7 @@
 
 ```
 Legend: session-request | 🔴 bugfix | 🟣 feature | 🔄 refactor | ✅ change | 🔵 discovery | ⚖️ decision
-C:\Users\10411\.claude\plans\peaceful-dazzling-sutton.md
+C:\Users\<user>\.claude\plans\peaceful-dazzling-sutton.md
   #3516  11:57 PM  🟣  ffprobe file analysis feature planned for CustomCommandPage  
   #3517            ⚖️  ffprobe file analysis feature implementation plan approved  
 General

@@ -88,7 +88,7 @@
        #1279           🔵  Documentation planning task initiated for ff-intelligent-neo project
      ..\..\Git\GithubManager\ff-intelligent-neo\pyproject.toml
        #1280  6:00 PM  ⚖️  Comprehensive documentation strategy defined for ff-intelligent-neo v2.0.0
-     C:\Users\10411\.claude\plans\sleepy-strolling-allen.md
+     C:\Users\<user>\.claude\plans\sleepy-strolling-allen.md
        #1281  6:08 PM  ✅  Documentation plan revised for field inventory format
        #1282  6:09 PM  ⚖️  Documentation plan approved for ff-intelligent-neo project
      General
@@ -3237,7 +3237,7 @@ Apr 23, 2026
        #1776  10:55 AM  🔵  Video processing application implementation planning completed
      core/models.py
        #1777  10:56 AM  🔵  Implementation planning phase examines existing data models and previous development plans
-     C:\Users\10411\.claude\plans\cosmic-seeking-pnueli.md
+     C:\Users\<user>\.claude\plans\cosmic-seeking-pnueli.md
        #1778  10:58 AM  ⚖️  Comprehensive Phase 3.5.1 implementation plan created for video processing application
      improvements
      General
@@ -3278,7 +3278,7 @@ Apr 23, 2026
        #1798            🔵  Model from_dict methods safely handle missing keys with defaults
      frontend/src/pages/MergePage.vue
        #1799            🔵  MergePage structure and MergeFileList component analyzed
-     C:\Users\10411\.claude\plans\cosmic-seeking-pnueli.md
+     C:\Users\<user>\.claude\plans\cosmic-seeking-pnueli.md
        #1800  4:29 PM  🔵  Plan agent hit 5-hour usage rate limit
      references/PRD-2.1.0.md
        #1801  5:02 PM  ✅  Phase 3 Development Initiated
